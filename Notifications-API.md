@@ -15,3 +15,5 @@ Get all current notifications. They will be returned in the following structure:
   }
 }
 ```
+
+**Note:** `multishell` will be changed to `notifications` in the next update.
