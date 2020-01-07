@@ -1,3 +1,13 @@
+### 1.1
++ Added Network application
++ Added [+] to launcher to add programs
++ Added Info tab to settings
+- Removed Logout option in launcher
+- Removed monitor tab in settings, and moved it to the Network application
+* Changed shell icon
+* Fixed sizing issues on smaller screens
+* Fixed changing background on internet indicator on launcher
+
 ### 1.0.3
 * Fixed updater
 
